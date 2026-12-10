@@ -12,7 +12,6 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: 'Auralis — Sensory Study Sanctuary',
   description: 'A sensory study sanctuary integrating rhythmic Pomodoro, atmospheric audio, and cognitive tools.',
-  themeColor: '#070A12',
 };
 
 export const viewport: Viewport = {
